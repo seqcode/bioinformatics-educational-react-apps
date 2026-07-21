@@ -126,7 +126,7 @@ function AlgoPanel({tab}){
           <div style={{paddingLeft:16}}>c = P[k]</div>
           <div style={{paddingLeft:16}}>top = C[c] + Occ[c][top]</div>
           <div style={{paddingLeft:16}}>bot = C[c] + Occ[c][bot]</div>
-          <div style={{paddingLeft:16}}>if top >= bot: no match, stop</div>
+          <div style={{paddingLeft:16}}>if top &ge; bot: no match, stop</div>
           <div>Matches = bot - top (at SA rows [top..bot))</div>
         </div>
       </>

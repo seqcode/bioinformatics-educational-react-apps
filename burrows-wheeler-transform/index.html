@@ -6,7 +6,7 @@
   <title>Burrows Wheeler Transform</title>
   <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
   <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
-  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <script src="https://unpkg.com/@babel/standalone@7/babel.min.js"></script>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { font-family: system-ui, -apple-system, sans-serif; }
@@ -142,7 +142,7 @@ function AlgoPanel({tab}){
           <div style={{paddingLeft:16}}>c = P[k]</div>
           <div style={{paddingLeft:16}}>top = C[c] + Occ[c][top]</div>
           <div style={{paddingLeft:16}}>bot = C[c] + Occ[c][bot]</div>
-          <div style={{paddingLeft:16}}>if top >= bot: no match, stop</div>
+          <div style={{paddingLeft:16}}>if top &ge; bot: no match, stop</div>
           <div>Matches = bot - top (at SA rows [top..bot))</div>
         </div>
       </>
